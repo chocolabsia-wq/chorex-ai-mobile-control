@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+# Cross-platform POSIX launcher for macOS and Linux
+set -eu
+DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+if [ -f "$DIR/chorex.py" ]; then
+  exec python3 "$DIR/chorex.py" "$@"
+fi
+exec python3 "$HOME/.chorex/bin/chorex.py" "$@"
