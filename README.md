@@ -26,7 +26,6 @@
   <img src="docs/media/guide/chorex-guide-video.webp" width="320" alt="Chorex 操作演示" />
 </p>
 
-> 实机录屏完整演示：[下载 / 查看 `chorex-demo.mp4`](docs/media/guide/chorex-demo.mp4)
 
 ### 真实场景演示
 
