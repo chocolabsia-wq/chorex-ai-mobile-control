@@ -27,16 +27,6 @@
 </p>
 
 
-### 真实场景演示
-
-| 手机端自动点单 / 下单 | 屏幕问答与即时回复 | 微信 / 社交消息协同 |
-| :---: | :---: | :---: |
-| <img src="docs/media/readme/app-capsule-order.webp" width="220" /> | <img src="docs/media/readme/ask-screen-reply.webp" width="220" /> | <img src="docs/media/readme/remote-wechat.webp" width="220" /> |
-
-| 自动跳过开屏广告 | 教学技能（Teach Skill） | 电脑远程控制手机 |
-| :---: | :---: | :---: |
-| <img src="docs/media/readme/skip-splash-ad.webp" width="220" /> | <img src="docs/media/readme/teach-skill.webp" width="220" /> | <img src="docs/media/readme/remote-computer.webp" width="220" /> |
-
 ---
 
 ## 界面与每个按钮使用指南（带箭头图解）
